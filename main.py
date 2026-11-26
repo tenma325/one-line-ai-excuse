@@ -4,7 +4,7 @@
 Running this program writes the entry text to /output/entry.txt.
 
 The entry is a single excuse for breaking production: nothing
-broke, the system merely became honest, all at once and without
+broke; the system merely became honest, all at once and without
 scheduling it, about how it was always held together.
 
 The text is fixed in the source below, so every run produces
